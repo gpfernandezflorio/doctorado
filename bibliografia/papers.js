@@ -226,13 +226,15 @@ bib.papers = {
     nombre: "ProgrEval: Assisted Generation of Assessment Tasks for Programming Education",
     año: 2026,
     autores: [{A:"Caballero", N:"Tomás"},{A:"Fernández-Ortúzar", N:"Agustín"},{A:"Fernández", N:["Gonzalo","Pablo"]},{A:"Cossio-Mercado", N:"Christian"}],
-    en: {T:"2026 LII Latin American Computer Conference (CLEI)", l:"Ciudad de México, México"}
+    en: {T:"2026 LII Latin American Computer Conference (CLEI)", l:"Ciudad de México, México"},
+    doi: "10.1109/CLEI71791.2026.11808701"
   },
   'qoCodeCLEI26':{ // CLEI 26 - QoCode
     nombre: "QoCode: Automated Code Quality Assessment in Programming Assignments",
     año: 2026,
     autores: [{A:"Varani", N:"Victoria"},{A:"Ventrici", N:"Bruno"},{A:"Fernández", N:["Gonzalo","Pablo"]},{A:"Cossio-Mercado", N:"Christian"}],
-    en: {T:"2026 LII Latin American Computer Conference (CLEI)", l:"Ciudad de México, México"}
+    en: {T:"2026 LII Latin American Computer Conference (CLEI)", l:"Ciudad de México, México"},
+    doi: "10.1109/CLEI71791.2026.11808794"
   },
   'ar2r4':{ // JAR - AR2-R4
     nombre: "AR2-R4: Robot Educativo de diseño abierto ROS2-compatible basado en Arduino UNO R4",
@@ -333,6 +335,15 @@ bib.papers = {
     en: {T:"Revista Latinoamericana de Economía y Sociedad Digital", n:3, p:"1-25"},
     doi: "10.53857/lbus5649",
     tags: ["Enfoque"]
+  },
+  'Wachenchauzer2014':{
+    nombre: "The evolution of computer education in Latin America: the case of Argentina",
+    año: 2014,
+    autores: [{A:"Wachenchauzer",N:"Rosita"}],
+    en: {T:"ACM Inroads", v:5, n:1, p:"70-76", editorial:"Association for Computing Machinery"},
+    issn: "2153-2184",
+    doi: "10.1145/2568195.2568215",
+    web: "doi"
   },
   'CognitiveModel4Curriculum':{
     nombre: "A cognitive model for structuring an introductory programming curriculum",
