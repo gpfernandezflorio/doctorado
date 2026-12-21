@@ -7739,7 +7739,7 @@ bib.papers = {
     autores: [{A:"Young",N:["Richard","M"]}],
     en: {T:"International Journal of Man-Machine Studies", v:15, n:1, p:"51-85"},
     issn: "0020-7373",
-    doi: "https://doi.org/10.1016/S0020-7373(81)80023-5",
+    doi: "10.1016/S0020-7373(81)80023-5",
     web: "https://www.sciencedirect.com/science/article/pii/S0020737381800235"
   },
   'Clancy2004':{
@@ -7790,7 +7790,7 @@ bib.papers = {
     autores: [{A:"du Boulay",N:"Benedict"},{A:"O'Shea",N:"Tim"},{A:"Monk",N:"John"}],
     en: {T:"International Journal of Man-Machine Studies", v:14, n:3, p:"237-249"},
     issn: "0020-7373",
-    doi: "https://doi.org/10.1016/S0020-7373(81)80056-9",
+    doi: "10.1016/S0020-7373(81)80056-9",
     web: "https://www.sciencedirect.com/science/article/pii/S0020737381800569"
   },
   'Reuter2021':{
@@ -7798,6 +7798,52 @@ bib.papers = {
     año: 2021,
     autores: [{A:"Reuter", N:"Shawn"}],
     web: "https://umm-csci.github.io/senior-seminar/seminars/fall2021/reuter.pdf"
+  },
+  'Adams2008a':{
+    nombre: "A Study of Educational Simulations Part I - Engagement and Learning",
+    año: 2008,
+    autores: [{A:"Adams",N:"Wendy"},{A:"Reid",N:"Sam"},{A:"LeMaster",N:"Ron"},{A:"Mckagan",N:"Sarah"},{A:"Perkins",N:"K"},{A:"Dubson",N:"Michael"},{A:"Wieman",N:"C"}],
+    en: {T:"Journal of Interactive Learning Research", v:19, n:3, p:"397-419"}
+  },
+  'Adams2008b':{
+    nombre: "A Study of Educational Simulations Part II - Interface Design",
+    año: 2008,
+    autores: [{A:"Adams",N:"Wendy"},{A:"Reid",N:"Sam"},{A:"LeMaster",N:"Ron"},{A:"Mckagan",N:"Sarah"},{A:"Perkins",N:"K"},{A:"Dubson",N:"Michael"},{A:"Wieman",N:"C"}],
+    en: {T:"Journal of Interactive Learning Research", v:19, n:4, p:"551-577"}
+  },
+  'Cagnat90':{
+    nombre: "The arcade laboratory: an environment to help teach algorithms",
+    año: 1990,
+    autores: [{A:"Cagnat",N:["J","M"]},{A:"Gueraud",N:"V"},{A:"Peyrin",N:["J","P"]}],
+    en: {T:"SIGCSE Bull.", v:22, n:4, p:"37-42", editorial:"Association for Computing Machinery"},
+    issn: "0097-8418",
+    doi: "10.1145/122153.122160",
+    web: "doi"
+  },
+  'Gueraud94':{
+    nombre: "Software environments for computer aided education",
+    año: 1994,
+    autores: [{A:"Gueraud",N:"V"},{A:"Cagnat",N:["J","P"]},{A:"David",N:["J","P"]},{A:"Pernin",N:["J","P"]}],
+    en: {T:"SIGCSE Bull.", v:26, n:2, p:"19-25", editorial:"Association for Computing Machinery"},
+    issn: "0097-8418",
+    doi: "10.1145/181648.181656",
+    web: "doi"
+  },
+  'Nechypurenko2020':{
+    nombre: "Using the Virtual Chemical Laboratories in Teaching the Solution of Experimental Problems in Chemistry of 9th Grade Students While Studying the Topic \"Solutions\"",
+    año: 2022,
+    autores: [{A:"Nechypurenko",N:"Pavlo"},{A:"Selivanova",N:"Tetiana"},{A:"Chernova",N:"Maryna"},{A:"Evangelist",N:"Olga"},{A:"Modlo",N:"Yevhenii"},{A:"Soloviev",N:"Vladimir"}],
+    en: {T:"Proceedings of the 1st Symposium on Advances in Educational Technology - Volume 1: AET", p:"319-335", editorial:"SciTePress"},
+    isbn: "978-989-758-558-6",
+    doi: "10.5220/0010924100003364"
+  },
+  'Tselegkaridis2025':{
+    nombre: "AABC: A Tool for Assessing Arduino Basic Coding Skills",
+    año: 2025,
+    autores: [{A:"Tselegkaridis",N:"Sokratis"},{A:"Sapounidis",N:"Theodosios"},{A:"Tokatlidis",N:"Christos"},{A:"Rapti",N:"Sophia"},{A:"Papakostas",N:"Dimitrios"}],
+    en: {T:"Computer Applications in Engineering Education", v:33, n:3, p:"e70029"},
+    doi: "10.1002/cae.70029",
+    web: "https://onlinelibrary.wiley.com/doi/abs/10.1002/cae.70029"
   },
   'CompCurr2005':{dup:'CC2005'},
   'CC2005':{
