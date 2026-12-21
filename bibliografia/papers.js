@@ -1913,7 +1913,7 @@ bib.papers = {
   'Talan2020':{
     nombre: "Efficiency of Digital and Non-Digital Educational Games: A Comparative Meta-Analysis and a Meta-Thematic Analysis",
     año: 2020,
-    autores: [{A:"Talan",N:"Tar{\\i}k"},{A:"Do{\\u{g}}an",N:"Yunus"},{A:"Batd{\\i",N:"Veli"}],
+    autores: [{A:"Talan",N:"Tar{\\i}k"},{A:"Do{\\u{g}}an",N:"Yunus"},{A:"Batd{\\i}",N:"Veli"}],
     en: {T:"Journal of Research on Technology in Education", v:52, n:4, p:"474-514"},
     doi: "10.1080/15391523.2020.1743798",
     web: "doi"
