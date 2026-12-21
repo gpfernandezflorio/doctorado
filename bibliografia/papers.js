@@ -5664,6 +5664,15 @@ bib.papers = {
     autores: [{A:"Metrailler",N:"C"},{A:"Mudry",N:"P-A"}],
     en: "Proceedings of the 6th ACM SIGPLAN Symposium on Scala"
   },
+  'MakeCode':{
+    nombre: "Microsoft MakeCode: embedded programming for education, in blocks and TypeScript",
+    año: 2019,
+    autores: [{A:"Ball",N:"Thomas"},{A:"Chatra",N:"Abhijith"},{A:"de Halleux",N:"Peli"},{A:"Hodges",N:"Steve"},{A:"Moskal",N:"Micha{\\l}"},{A:"Russell",N:"Jacqueline"}],
+    en: {T:"Proceedings of the 2019 ACM SIGPLAN Symposium on SPLASH-E", p:"7-12", editorial:"Association for Computing Machinery"},
+    isbn: "9781450369893",
+    doi: "10.1145/3358711.3361630",
+    web: "doi"
+  },
   'MakeCodeCODAL':{
     nombre: "MakeCode and CODAL: Intuitive and Efficient Embedded Systems Programming for Education",
     año: 2018,
