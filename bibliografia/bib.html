@@ -463,6 +463,59 @@
         phdthesis:{title:bibTitulo, author:bibAutor, year:'año', school:bibSchool, doi:bibDOI},
         misc:{title:bibTitulo, author:bibAutor, howpublished:bibHowPub, year:'año', doi:bibDOI}
       };
+      const cleans = { // Que coincida con el registro 'cleans' de bibToJs.py
+        'Á':["'","A"],
+        'É':["'","E"],
+        'Í':["'","I"],
+        'Ó':["'","O"],
+        'Ú':["'","U"],
+        'á':["'","a"],
+        'é':["'","e"],
+        'í':["'","i"],
+        'ó':["'","o"],
+        'ú':["'","u"],
+        'Ñ':["~","N"],
+        'ñ':["~","n"],
+        'ã':["~","a"],
+        'õ':["~","o"],
+        'Ö':['"',"O"],
+        'ä':['"',"a"],
+        'ö':['"',"o"],
+        'ü':['"',"u"],
+        'ê':["^","e"],
+        'Ğ':["u","G"],
+        'ğ':["u","g"],
+        'ž':["v","z"],
+        'ç':["c","c"],
+        'ı':["i"],
+        'ø':["o"],
+        'ł':["l"],
+        'ß':["ss"],
+        'å':["aa"],
+        'æ':["ae"],
+        '&':["&"],
+        '%':["%"],
+        '$':["$"],
+        '#':["#"],
+        '_':["_"],
+        '{':["{"],
+        '}':["}"],
+        '"':['"'],
+        '~':"\\textasciitilde{}",
+        '^':"\\textasciicircum{}",
+        '\\':"\\textbackslash{}"
+      };
+      function primeraVariante(elem) { // Que sea la contraparte de la función 'variantes' de bibToJs.py
+        if (typeof elem == "string") {
+          return elem;
+        }
+        if (elem.length == 1) {
+          return "{\\" + elem[0] + "}";
+        }
+        if (elem.length == 2) {
+          return "{\\" + elem[0] + "{" + elem[1] + "}}";
+        }
+      };
       function texClean(dato) {
         let resultado = dato;
         if (Array.isArray(resultado)) {
@@ -476,16 +529,8 @@
             resultado[k] = texClean(dato[k]);
           }
         } else if (typeof resultado == 'string') {
-          const cleans = {
-            'Á':"\\'A",
-            'É':"\\'E",
-            'Í':"\\'I",
-            'Ó':"\\'O",
-            'Ú':"\\'U",
-            '&':"\\&"
-          };
           for (r in cleans) {
-            resultado = resultado.replaceAll(r, cleans[r]);
+            resultado = resultado.replaceAll(r, primeraVariante(cleans[r]));
           }
         }
         return resultado;

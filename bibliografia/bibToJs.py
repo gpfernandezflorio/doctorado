@@ -161,7 +161,7 @@ def parseLinea(linea):
   clave = linea[0:iEq]
   dato = linea[iEq+1:]
   resultado['clave'] = trim(clave).lower()
-  resultado['dato'] = trim(dato).replace("\\","\\\\").replace('"','\\"')
+  resultado['dato'] = trim(clean(dato, resultado['clave']))
   return resultado
 
 def numero(n):
@@ -179,6 +179,72 @@ def trim(s):
   while i > 0 and s[i] in [" ","}",",","'",'"']:
     i -= 1
   return s[:i+1]
+
+cleans = { # Que coincida con el registro cleans de bib.html
+  'Á':["'","A"],
+  'É':["'","E"],
+  'Í':["'","I"],
+  'Ó':["'","O"],
+  'Ú':["'","U"],
+  'á':["'","a"],
+  'é':["'","e"],
+  'í':["'","i"],
+  'ó':["'","o"],
+  'ú':["'","u"],
+  'Ñ':["~","N"],
+  'ñ':["~","n"],
+  'ã':["~","a"],
+  'õ':["~","o"],
+  'Ö':['"',"O"],
+  'ä':['"',"a"],
+  'ö':['"',"o"],
+  'ü':['"',"u"],
+  'ê':["^","e"],
+  'Ğ':["u","G"],
+  'ğ':["u","g"],
+  'ž':["v","z"],
+  'ç':["c","c"],
+  'ı':["i"],
+  'ø':["o"],
+  'ł':["l"],
+  'ß':["ss"],
+  'å':["aa"],
+  'æ':["ae"],
+  '&':["&"],
+  '%':["%"],
+  '$':["$"],
+  '#':["#"],
+  '_':["_"],
+  '{':["{"],
+  '}':["}"],
+  '"':['"'],
+  '~':"\\textasciitilde{}",
+  '^':"\\textasciicircum{}",
+  '\\':"\\textbackslash{}"
+}
+
+def variantes(elem): # Que sea la contraparte de la función 'primeraVariante' de bib.html
+  if type(elem) == type(""):
+    return [elem]
+  if len(elem) == 1:
+    return [
+      "{\\" + elem[0] + "}",
+      "\\" + elem[0]
+    ]
+  if len(elem) == 2:
+    return [
+      "{\\" + elem[0] + elem[1] + "}",
+      "\\" + elem[0] + elem[1],
+      "{\\" + elem[0] + "{" + elem[1] + "}}"
+    ]
+
+def clean(dato, clave):
+  if clave == "pages":
+    return dato.replace("--","-")
+  for r in cleans:
+    for v in variantes(cleans[r]):
+      dato = dato.replace(v, r)
+  return dato
 
 listShow = [
   'nombre',

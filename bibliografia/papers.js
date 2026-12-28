@@ -1686,9 +1686,9 @@ bib.papers = {
     doi: "10.5565/rev/ensciencias.5013"
   },
   'PozoGomezCrespo1998':{
-    nombre: "Aprender y ense{\\~n}ar ciencia: del conocimiento cotidiano al conocimiento cient{\\'\\i}fico",
+    nombre: "Aprender y enseñar ciencia: del conocimiento cotidiano al conocimiento científico",
     año: 1998,
-    autores: [{A:["Pozo","Municio"],N:["Juan","Ignacio"]},{A:["Gómez","Crespo"],N:["Miguel","{\\'A}ngel"]}],
+    autores: [{A:["Pozo","Municio"],N:["Juan","Ignacio"]},{A:["Gómez","Crespo"],N:["Miguel","Ángel"]}],
     editorial: "Morata",
     isbn: "9788471124401",
     web: "https://books.google.com.ar/books?id=aTo6TMfVEIgC"
@@ -1890,14 +1890,14 @@ bib.papers = {
     nombre: "A Review of Serious Games for Programming",
     año: 2018,
     autores: [{A:"Miljanovic",N:["Michael","A"]},{A:"Bradbury",N:["Jeremy","S"]}],
-    en: {T:"Serious Games: 4th Joint International Conference, JCSG 2018, Proceedings", v:11243, p:"204-216", autores:[{A:"G{\"o}bel",N:"Stefan"},{A:"Garcia-Agundez",N:"Augusto"},{A:"Tregel",N:"Thomas"},{A:"Ma",N:"Minhua"},{A:["Baalsrud","Hauge"],N:"Jannicke"},{A:"Oliveira",N:"Manuel"},{A:"Marsh",N:"Tim"},{A:"Caserman",N:"Polona"}], editorial:"Springer"},
+    en: {T:"Serious Games: 4th Joint International Conference, JCSG 2018, Proceedings", v:11243, p:"204-216", autores:[{A:"Göbel",N:"Stefan"},{A:"Garcia-Agundez",N:"Augusto"},{A:"Tregel",N:"Thomas"},{A:"Ma",N:"Minhua"},{A:["Baalsrud","Hauge"],N:"Jannicke"},{A:"Oliveira",N:"Manuel"},{A:"Marsh",N:"Tim"},{A:"Caserman",N:"Polona"}], editorial:"Springer"},
     doi: "10.1007/978-3-030-02762-9_21",
     web: "doi"
   },
   'Videnovik2023':{
     nombre: "Game-Based Learning in Computer Science Education: A Scoping Literature Review",
     año: 2023,
-    autores: [{A:"Videnovik",N:"Maja"},{A:"Vold",N:"Tone"},{A:"Ki{\\o}nig",N:"Linda"},{A:["Madevska","Bogdanova"],N:"Ana"},{A:"Trajkovik",N:"Vladimir"}],
+    autores: [{A:"Videnovik",N:"Maja"},{A:"Vold",N:"Tone"},{A:"Kiönig",N:"Linda"},{A:["Madevska","Bogdanova"],N:"Ana"},{A:"Trajkovik",N:"Vladimir"}],
     en: {T:"International Journal of STEM Education", v:10, n:1, p:"54"},
     doi: "10.1186/s40594-023-00447-2",
     web: "doi"
@@ -1913,7 +1913,7 @@ bib.papers = {
   'Talan2020':{
     nombre: "Efficiency of Digital and Non-Digital Educational Games: A Comparative Meta-Analysis and a Meta-Thematic Analysis",
     año: 2020,
-    autores: [{A:"Talan",N:"Tar{\\i}k"},{A:"Do{\\u{g}}an",N:"Yunus"},{A:"Batd{\\i}",N:"Veli"}],
+    autores: [{A:"Talan",N:"Tarık"},{A:"Doğan",N:"Yunus"},{A:"Batdı",N:"Veli"}],
     en: {T:"Journal of Research on Technology in Education", v:52, n:4, p:"474-514"},
     doi: "10.1080/15391523.2020.1743798",
     web: "doi"
@@ -3585,7 +3585,7 @@ bib.papers = {
   'Menon2019':{
     nombre: "Computational thinking development and assessment through tabletop escape games",
     año: 2019,
-    autores: [{A:"Menon",N:"Divya"},{A:"Vi{\\'e}ville",N:"Thierry"},{A:"Romero",N:"Margarida"}],
+    autores: [{A:"Menon",N:"Divya"},{A:"Viéville",N:"Thierry"},{A:"Romero",N:"Margarida"}],
     en: {T:"Int. J. Serious Games", v:6, p:"3-18"},
     web: "https://api.semanticscholar.org/CorpusID:211137733"
   },
@@ -5667,7 +5667,7 @@ bib.papers = {
   'MakeCode':{
     nombre: "Microsoft MakeCode: embedded programming for education, in blocks and TypeScript",
     año: 2019,
-    autores: [{A:"Ball",N:"Thomas"},{A:"Chatra",N:"Abhijith"},{A:"de Halleux",N:"Peli"},{A:"Hodges",N:"Steve"},{A:"Moskal",N:"Micha{\\l}"},{A:"Russell",N:"Jacqueline"}],
+    autores: [{A:"Ball",N:"Thomas"},{A:"Chatra",N:"Abhijith"},{A:"de Halleux",N:"Peli"},{A:"Hodges",N:"Steve"},{A:"Moskal",N:"Michał"},{A:"Russell",N:"Jacqueline"}],
     en: {T:"Proceedings of the 2019 ACM SIGPLAN Symposium on SPLASH-E", p:"7-12", editorial:"Association for Computing Machinery"},
     isbn: "9781450369893",
     doi: "10.1145/3358711.3361630",
@@ -6468,7 +6468,7 @@ bib.papers = {
     url: 'https://www.csunplugged.org/es/'
   },
   'viewsAttitudesNIntentios':{
-    nombre: "CS Unplugged and middle-school students\' views, attitudes, and intentions regarding CS",
+    nombre: "CS Unplugged and middle-school students' views, attitudes, and intentions regarding CS",
     año: 2012,
     autores: [{A:"Taub",N:"Rivka"},{A:"Armoni",N:"Michal"},{A:"Ben-Ari",N:"Mordechai"}],
     en: {C:"TOCE_12_2", p:"8"},
@@ -6903,7 +6903,7 @@ bib.papers = {
   'Belsare2023':{
     nombre: "Micro-ROS",
     año: 2023,
-    autores: [{A:"Belsare",N:"Kaiwalya"},{A:"Rodriguez",N:["Antonio","Cuadros"]},{A:"S{\\'a}nchez",N:["Pablo","Garrido"]},{A:"Hierro",N:"Juanjo"},{A:"Ko{\\l}con",N:"Tomasz"},{A:"Lange",N:"Ralph"},{A:"L{\\\"u}tkebohle",N:"Ingo"},{A:"Malki",N:"Alexandre"},{A:"Losa",N:["Jaime","Martin"]},{A:"Melendez",N:"Francisco"},{A:"Rodriguez",N:["Maria","Merlan"]},{A:"Nordmann",N:"Arne"},{A:"Staschulat",N:"Jan"},{A:"von Mendel",N:"Julian"}],
+    autores: [{A:"Belsare",N:"Kaiwalya"},{A:"Rodriguez",N:["Antonio","Cuadros"]},{A:"Sánchez",N:["Pablo","Garrido"]},{A:"Hierro",N:"Juanjo"},{A:"Kołcon",N:"Tomasz"},{A:"Lange",N:"Ralph"},{A:"Lütkebohle",N:"Ingo"},{A:"Malki",N:"Alexandre"},{A:"Losa",N:["Jaime","Martin"]},{A:"Melendez",N:"Francisco"},{A:"Rodriguez",N:["Maria","Merlan"]},{A:"Nordmann",N:"Arne"},{A:"Staschulat",N:"Jan"},{A:"von Mendel",N:"Julian"}],
     en: {T:"Robot Operating System (ROS): The Complete Reference (Volume 7)", p:"3-55", autores:[{A:"Koubaa",N:"Anis"}], editorial:"Springer International Publishing"},
     isbn: "978-3-031-09062-2",
     doi: "10.1007/978-3-031-09062-2_2",
@@ -6913,7 +6913,7 @@ bib.papers = {
     nombre: "Turtlebot 3 as a Robotics Education Platform",
     año: 2020,
     autores: [{A:"Amsters",N:"Robin"},{A:"Slaets",N:"Peter"}],
-    en: {T:"Robotics in Education", p:"170-181", autores:[{A:"Merdan",N:"Munir"},{A:"Lepuschitz",N:"Wilfried"},{A:"Koppensteiner",N:"Gottfried"},{A:"Balogh",N:"Richard"},{A:"Obdr{\\v{z}}{\\'a}lek",N:"David"}], editorial:"Springer International Publishing"},
+    en: {T:"Robotics in Education", p:"170-181", autores:[{A:"Merdan",N:"Munir"},{A:"Lepuschitz",N:"Wilfried"},{A:"Koppensteiner",N:"Gottfried"},{A:"Balogh",N:"Richard"},{A:"Obdržálek",N:"David"}], editorial:"Springer International Publishing"},
     isbn: "978-3-030-26945-6"
   },
   'mbot':{
@@ -7116,7 +7116,7 @@ bib.papers = {
   'Dobslaw2023':{
     nombre: "The Gap between Higher Education and the Software Industry - A Case Study on Technology Differences",
     año: 2023,
-    autores: [{A:"Dobslaw",N:"Felix"},{A:"Angelin",N:"Kristian"},{A:"\\\"{O}berg",N:"Lena-Maria"},{A:"Ahmad",N:"Awais"}],
+    autores: [{A:"Dobslaw",N:"Felix"},{A:"Angelin",N:"Kristian"},{A:"Öberg",N:"Lena-Maria"},{A:"Ahmad",N:"Awais"}],
     en: {T:"Proceedings of the 5th European Conference on Software Engineering Education", p:"11-21", editorial:"Association for Computing Machinery"},
     isbn: "9781450399562",
     doi: "10.1145/3593663.3593690",
@@ -7419,7 +7419,7 @@ bib.papers = {
   'Toda2019':{
     nombre: "Analysing gamification elements in educational environments using an existing Gamification taxonomy",
     año: 2020,
-    autores: [{A:"Toda",N:["Armando","Maciel"]},{A:"Klock",N:["Ana","Carolina","Tom{\\'{e}}"]},{A:"Oliveira",N:"Wilk"},{A:"Palomino",N:["Paula","Toledo"]},{A:"Rodrigues",N:["Luiz","A","L"]},{A:"Shi",N:"Lei"},{A:"Bittencourt",N:["Ig","Ibert"]},{A:"Gasparini",N:"Isabela"},{A:"Isotani",N:"Seiji"},{A:"Cristea",N:["Alexandra","I"]}],
+    autores: [{A:"Toda",N:["Armando","Maciel"]},{A:"Klock",N:["Ana","Carolina","Tomé"]},{A:"Oliveira",N:"Wilk"},{A:"Palomino",N:["Paula","Toledo"]},{A:"Rodrigues",N:["Luiz","A","L"]},{A:"Shi",N:"Lei"},{A:"Bittencourt",N:["Ig","Ibert"]},{A:"Gasparini",N:"Isabela"},{A:"Isotani",N:"Seiji"},{A:"Cristea",N:["Alexandra","I"]}],
     en: {T:"CoRR", v:"abs/2008.05473"},
     web: "https://arxiv.org/abs/2008.05473"
   },
@@ -7500,8 +7500,8 @@ bib.papers = {
   'Goncalves2020':{
     nombre: "An Arduino Simulator in Classroom - a Case Study",
     año: 2020,
-    autores: [{A:"Gon\\c{c}alves",N:["Paulo","F"]},{A:"S\\'{a}",N:"Jo\\~{a}o"},{A:"Coelho",N:"Anabela"},{A:"Dur\\~{a}es",N:"Jo\\~{a}o"}],
-    en: {T:"First International Computer Programming Education Conference (ICPEC 2020)", v:81, p:"12:1-12:12", autores:[{A:"Queir\\'{o}s",N:"Ricardo"},{A:"Portela",N:"Filipe"},{A:"Pinto",N:"M\\'{a}rio"},{A:"Sim\\~{o}es",N:"Alberto"}], editorial:"Schloss Dagstuhl -- Leibniz-Zentrum f{\\\"u}r Informatik"},
+    autores: [{A:"Gonçalves",N:["Paulo","F"]},{A:"Sá",N:"João"},{A:"Coelho",N:"Anabela"},{A:"Durães",N:"João"}],
+    en: {T:"First International Computer Programming Education Conference (ICPEC 2020)", v:81, p:"12:1-12:12", autores:[{A:"Queirós",N:"Ricardo"},{A:"Portela",N:"Filipe"},{A:"Pinto",N:"Mário"},{A:"Simões",N:"Alberto"}], editorial:"Schloss Dagstuhl -- Leibniz-Zentrum für Informatik"},
     isbn: "978-3-95977-153-5",
     issn: "2190-6807",
     doi: "10.4230/OASIcs.ICPEC.2020.12",
@@ -7598,14 +7598,14 @@ bib.papers = {
   'jimenez2024computational':{
     nombre: "Computational Concepts and their Assessment in Preschool Students: An Empirical Study",
     año: 2024,
-    autores: [{A:"Jim{\\'e}nez",N:"Marcos"},{A:"Moreno-Le{\\'o}n",N:"Jes{\\'u}s"},{A:"Zapata-C{\\'a}ceres",N:"Mar{\\'\\i}a"},{A:"Rom{\\'a}n-Gonz{\\'a}lez",N:"Marcos"},{A:"Robles",N:"Gregorio"},{A:"Mart{\\'\\i}n-Barroso",N:"Estefan{\\'\\i}a"}],
+    autores: [{A:"Jiménez",N:"Marcos"},{A:"Moreno-Leán",N:"Jesús"},{A:"Zapata-Cáceres",N:"María"},{A:"Román-González",N:"Marcos"},{A:"Robles",N:"Gregorio"},{A:"Martín-Barroso",N:"Estefanía"}],
     en: {T:"Journal of Science Education and Technology", v:33, p:"998-1020", editorial:"Springer"},
     doi: "10.1007/s10956-024-10142-8"
   },
   'sadosky2022programar':{
-    nombre: "La ense{\\~n}anza de la programaci{\\'o}n en la escuela: aprendizajes fundamentales para la educaci{\\'o}n obligatoria",
+    nombre: "La enseñanza de la programacián en la escuela: aprendizajes fundamentales para la educacián obligatoria",
     año: 2022,
-    autores: [{A:"Sadosky",N:"Fundaci{\\'o}n"}],
+    autores: [{A:"Sadosky",N:"Fundacián"}],
     web: "https://program.ar"
   },
   'UNESCO2019':{
@@ -7622,7 +7622,7 @@ bib.papers = {
     en: {T:"Educational Technology", v:14, n:6, p:"5-10"}
   },
   'DeKetele1984':{
-    nombre: "Observar para educar: observaci{\\'o}n y evaluaci{\\'o}n en la pr{\\'a}ctica educativa",
+    nombre: "Observar para educar: observacián y evaluacián en la práctica educativa",
     año: 1984,
     autores: [{A:"de Ketele",N:"J.M."}],
     editorial: "Visor",
@@ -7659,7 +7659,7 @@ bib.papers = {
   'BohmJacopini1966':{
     nombre: "Flow diagrams, turing machines and languages with only two formation rules",
     año: 1966,
-    autores: [{A:"B{\\\"o}hm",N:"Corrado"},{A:"Jacopini",N:"Giuseppe"}],
+    autores: [{A:"Böhm",N:"Corrado"},{A:"Jacopini",N:"Giuseppe"}],
     en: {T:"Commun. ACM", v:9, n:5, p:"366-371", editorial:"Association for Computing Machinery"},
     issn: "0001-0782",
     doi: "10.1145/355592.365646",
@@ -7755,7 +7755,7 @@ bib.papers = {
     nombre: "Misconceptions and attitudes that interfere with learning to program",
     año: 2005,
     autores: [{A:"Clancy",N:"Michael"}],
-    en: {T:"Computer science education research", p:"95-110", editorial:"Taylor \\& Francis"}
+    en: {T:"Computer science education research", p:"95-110", editorial:"Taylor & Francis"}
   },
   'LiskovZilles1974':{
     nombre: "Programming with abstract data types",
@@ -7764,16 +7764,16 @@ bib.papers = {
     en: {T:"ACM Sigplan Notices", v:9, n:4, p:"50-59", editorial:"ACM, New York, NY, USA"}
   },
   'LlorensMolina1991':{
-    nombre: "Comenzando a aprender qu{\\'\\i}mica: ideas para el dise{\\~n}o curricular",
+    nombre: "Comenzando a aprender química: ideas para el diseño curricular",
     año: 1991,
-    autores: [{A:"Llor{\\'e}ns Molina",N:["Juan","Antonio"]}],
+    autores: [{A:"Lloréns Molina",N:["Juan","Antonio"]}],
     editorial: "Visor"
   },
   'Moreira2002':{
-    nombre: "Modelos mentales y modelos conceptuales en la ense{\\~n}anza \\& aprendizaje de las ciencias",
+    nombre: "Modelos mentales y modelos conceptuales en la enseñanza & aprendizaje de las ciencias",
     año: 2002,
-    autores: [{A:"Moreira",N:["Marco","Antonio"]},{A:"Greca",N:["Ileana","Mar{\\'\\i}a"]},{A:"Rodr{\\'\\i}guez Palmero",N:["Mar{\\'\\i}a","Luz"]}],
-    en: {T:"Revista brasileira de pesquisa em educa{\\c{c}}{\\~a}o em ci{\\^e}ncias", v:2, n:3, p:"37-57"}
+    autores: [{A:"Moreira",N:["Marco","Antonio"]},{A:"Greca",N:["Ileana","María"]},{A:"Rodríguez Palmero",N:["María","Luz"]}],
+    en: {T:"Revista brasileira de pesquisa em educação em ciências", v:2, n:3, p:"37-57"}
   },
   'QianLehman2017':{
     nombre: "Students’ misconceptions and other difficulties in introductory programming: A literature review",
