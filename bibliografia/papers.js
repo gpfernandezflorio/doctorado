@@ -7272,6 +7272,94 @@ bib.papers = {
     en: {T:"British Journal of Educational Technology", v:55, n:1, p:"259-276"},
     doi: "10.1111/bjet.13353"
   },
+  'Adams1975':{
+    nombre: "Teaching declarative programming",
+    año: 1975,
+    autores: [{A:"Adams",N:["J","Mack"]}],
+    en: {T:"Proceedings of the fifth SIGCSE technical symposium on Computer science education", p:"83-85"}
+  },
+  'Albluwi2026':{
+    nombre: "Computing Education When Writing Code Is No Longer the Challenge",
+    año: 2026,
+    autores: [{A:"Albluwi",N:"Ibrahim"},{A:"Bouvier",N:"Dennis"},{A:"Brabrand",N:"Claus"},{A:"Craig",N:"Michelle"},{A:"Duran",N:"Rodrigo"},{A:"Hundhausen",N:"Christopher"},{A:"Lewis",N:"Colleen"},{A:"Lin",N:"Kevin"},{A:"Luxton-Reilly",N:"Andrew"},{A:"Porter",N:"Leo"},{A:"others",N:"others"}],
+    en: {T:"Communications of the ACM", v:69, n:9, p:"22-25", editorial:"ACM", l:"New York, NY, USA"}
+  },
+  'CashmanMein1975':{
+    nombre: "On the need for teaching problem-solving in a Computer Science Curriculum",
+    año: 1975,
+    autores: [{A:"Cashman",N:["William","F"]},{A:"Mein",N:["William","J"]}],
+    en: {T:"Proceedings of the fifth SIGCSE technical symposium on Computer science education", p:"40-46"}
+  },
+  'Castillo2015':{
+    nombre: "Una propuesta didáctica para perfeccionar la algoritmización computacional",
+    año: 2015,
+    autores: [{A:"Castillo",N:["Antonio","Salgado"]},{A:"Berenguer",N:["Isabel","Alonso"]},{A:"Sánchez",N:["Alexander","Gorina"]}],
+    en: {T:"Didasc@lia: Didáctica y Educación", v:6, n:4, p:"149-160", editorial:"Centro de Estudios Pedagógicos de la Universitaria de Las Tunas (CEPUT)"},
+    issn: "2224-2643"
+  },
+  'Davila2016':{
+    nombre: "Comparativa de Abordajes de Cursos Introductorios de Programación",
+    año: 2016,
+    autores: [{A:"Dávila",N:["Mauricio","R"]}],
+    en: {T:"Revista Latinoamericana de Ingeniería de Software", v:4, n:3, p:"143-158"},
+    issn: "2314-2642",
+    doi: "10.18294/relais.2016.143-158",
+    web: "https://www.ingentaconnect.com/content/doaj/23142642/2016/00000004/00000003/art00001"
+  },
+  'Fisher1973':{
+    nombre: "Separation of introductory programming and language instruction",
+    año: 1973,
+    autores: [{A:"Fisher",N:"P"},{A:"Hankley",N:"W"},{A:"Wallentine",N:"Virgil"}],
+    en: {T:"ACM SIGCSE Bulletin", v:5, n:1, p:"9-14", editorial:"ACM", l:"New York, NY, USA"}
+  },
+  'HansonMaly1975':{
+    nombre: "A first course in computer science: What it should be and why.",
+    año: 1975,
+    autores: [{A:"Hanson",N:"Allan"},{A:"Maly",N:"Kurt"}],
+    en: {T:"ACM SIGCSE Bulletin", v:7, n:1, p:"95-101", editorial:"ACM", l:"New York, NY, USA"}
+  },
+  'InsuastiPortilla2016':{
+    nombre: "Problemas de enseñanza y aprendizaje de los fundamentos de programación",
+    año: 2016,
+    autores: [{A:"Insuasti",N:"Jesús"}],
+    en: {T:"Revista educación y desarrollo social", v:10, n:2, p:"234-246"}
+  },
+  'KernighanPlauger1974':{
+    nombre: "Programming style: Examples and counterexamples",
+    año: 1974,
+    autores: [{A:"Kernighan",N:["Brian","W"]},{A:"Plauger",N:["Phillip","J"]}],
+    en: {T:"ACM Computing Surveys (CSUR)", v:6, n:4, p:"303-319", editorial:"ACM", l:"New York, NY, USA"}
+  },
+  'Prokofyevaa2017':{
+    nombre: "Introductory programming training of first year students",
+    año: 2017,
+    autores: [{A:"Prokofyeva",N:"Natalya"},{A:"Uhanova",N:"Marina"},{A:"Katalnikova",N:"Sabina"},{A:"Synytsya",N:"Kateryna"},{A:"Jurenoks",N:"Aleksejs"}],
+    en: {T:"Procedia Computer Science", v:104, p:"286-293", editorial:"Elsevier"}
+  },
+  'Salton1973':{
+    nombre: "Introductory programming at Cornell",
+    año: 1973,
+    autores: [{A:"Salton",N:"Gerard"}],
+    en: {T:"ACM SIGCSE Bulletin", v:5, n:1, p:"18-20", editorial:"ACM", l:"New York, NY, USA"}
+  },
+  'bullshitUniversities':{
+    nombre: "Bullshit universities: the future of automated education",
+    año: 2025,
+    autores: [{A:"Sparrow",N:"Robert"},{A:"Flenady",N:"Gene"}],
+    en: {T:"Ai & Society", v:40, n:7, p:"5285-5296", editorial:"Springer"}
+  },
+  'practicingAbstraction':{
+    nombre: "Practicing abstraction through a top-down problem-solving framework in a cs1 course",
+    año: 2024,
+    autores: [{A:"Brieven",N:"Géraldine"},{A:"Donnet",N:"Benoît"}],
+    en: {T:"10th International Conference on Higher Education Advances (HEAd'24)"}
+  },
+  'stepsBeforeSyntax':{
+    nombre: "Steps before syntax: Helping novice programmers solve problems using the PCDIT framework",
+    año: 2021,
+    autores: [{A:"Kurniawan",N:"Oka"},{A:"Jégourel",N:"Cyrille"},{A:"Lee",N:"Norman Tiong Seng"},{A:"De Mari",N:"Matthieu"},{A:"Poskitt",N:["Christopher","M"]}],
+    en: {T:"arXiv preprint arXiv:2109.08896"}
+  },
   'LiuHu2024':{
     nombre: "Unplugged programming practice in Chinese rural primary schools: a method to foster students' computational thinking and resilience",
     año: 2024,
@@ -7761,7 +7849,7 @@ bib.papers = {
     nombre: "Programming with abstract data types",
     año: 1974,
     autores: [{A:"Liskov",N:"Barbara"},{A:"Zilles",N:"Stephen"}],
-    en: {T:"ACM Sigplan Notices", v:9, n:4, p:"50-59", editorial:"ACM, New York, NY, USA"}
+    en: {T:"ACM Sigplan Notices", v:9, n:4, p:"50-59", editorial:"ACM", l:"New York, NY, USA"}
   },
   'LlorensMolina1991':{
     nombre: "Comenzando a aprender química: ideas para el diseño curricular",
@@ -7779,7 +7867,7 @@ bib.papers = {
     nombre: "Students’ misconceptions and other difficulties in introductory programming: A literature review",
     año: 2017,
     autores: [{A:"Qian",N:"Yizhou"},{A:"Lehman",N:"James"}],
-    en: {T:"ACM Transactions on Computing Education (TOCE)", v:18, n:1, p:"1-24", editorial:"ACM, New York, NY, USA"}
+    en: {T:"ACM Transactions on Computing Education (TOCE)", v:18, n:1, p:"1-24", editorial:"ACM", l:"New York, NY, USA"}
   },
   'Reynolds1998':{
     nombre: "Theories of programming languages",
