@@ -464,6 +464,17 @@
         misc:{title:bibTitulo, author:bibAutor, howpublished:bibHowPub, year:'año', doi:bibDOI}
       };
       const cleans = { // Que coincida con el registro 'cleans' de bibToJs.py
+        // '{':["{"],
+        // '}':["}"],
+        '\\':"\\textbackslash{}",
+        '~':"\\textasciitilde{}",
+        '^':"\\textasciicircum{}",
+        '&':["&"],
+        '%':["%"],
+        '$':["$"],
+        '#':["#"],
+        '_':["_"],
+        '"':['"'],
         'Á':["'","A"],
         'É':["'","E"],
         'Í':["'","I"],
@@ -483,6 +494,7 @@
         'ö':['"',"o"],
         'ü':['"',"u"],
         'ê':["^","e"],
+        'î':["^","\\i"],
         'Ğ':["u","G"],
         'ğ':["u","g"],
         'ž':["v","z"],
@@ -492,18 +504,7 @@
         'ł':["l"],
         'ß':["ss"],
         'å':["aa"],
-        'æ':["ae"],
-        '&':["&"],
-        '%':["%"],
-        '$':["$"],
-        '#':["#"],
-        '_':["_"],
-        '{':["{"],
-        '}':["}"],
-        '"':['"'],
-        '~':"\\textasciitilde{}",
-        '^':"\\textasciicircum{}",
-        '\\':"\\textbackslash{}"
+        'æ':["ae"]
       };
       function primeraVariante(elem) { // Que sea la contraparte de la función 'variantes' de bibToJs.py
         if (typeof elem == "string") {

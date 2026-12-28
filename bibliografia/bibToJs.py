@@ -181,6 +181,17 @@ def trim(s):
   return s[:i+1]
 
 cleans = { # Que coincida con el registro cleans de bib.html
+  # '{':["{"],
+  # '}':["}"],
+  '\\':"\\textbackslash{}",
+  '~':"\\textasciitilde{}",
+  '^':"\\textasciicircum{}",
+  '&':["&"],
+  '%':["%"],
+  '$':["$"],
+  '#':["#"],
+  '_':["_"],
+  '"':['"'],
   'Á':["'","A"],
   'É':["'","E"],
   'Í':["'","I"],
@@ -200,6 +211,7 @@ cleans = { # Que coincida con el registro cleans de bib.html
   'ö':['"',"o"],
   'ü':['"',"u"],
   'ê':["^","e"],
+  'î':["^","\\i"],
   'Ğ':["u","G"],
   'ğ':["u","g"],
   'ž':["v","z"],
@@ -209,18 +221,7 @@ cleans = { # Que coincida con el registro cleans de bib.html
   'ł':["l"],
   'ß':["ss"],
   'å':["aa"],
-  'æ':["ae"],
-  '&':["&"],
-  '%':["%"],
-  '$':["$"],
-  '#':["#"],
-  '_':["_"],
-  '{':["{"],
-  '}':["}"],
-  '"':['"'],
-  '~':"\\textasciitilde{}",
-  '^':"\\textasciicircum{}",
-  '\\':"\\textbackslash{}"
+  'æ':["ae"]
 }
 
 def variantes(elem): # Que sea la contraparte de la función 'primeraVariante' de bib.html
